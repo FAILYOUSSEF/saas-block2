@@ -8,7 +8,11 @@ elif score >= 14:
     print ("GOOD")
 elif score >=12:
     print ("pretty good")
-elif score >=10:
+elif score == 10:
+    print ("pass")
+elif score ==9.99:
+    print("not adimtted")
+elif score >10:
     print("fiar")
 elif score <10:
     print ("not permitted")
